@@ -53,9 +53,6 @@ Fullstack Development · Mobile Applications · Software Testing & Test Automati
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yamannsinem/yamannsinem/output/github-snake.svg" />
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/yamannsinem/yamannsinem/output/github-snake.svg" />
 </picture>
-
-<sub>Building reliable software, one tested commit at a time.</sub>
-
 </div>
 
 <!-- Renkli dalga footer -->
