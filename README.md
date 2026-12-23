@@ -1,11 +1,6 @@
 <h1 align="center">
-  👋🏼 Hi, I'm <span style="color:#FF69B4;">Sinem​🧚</span>
+   Hi, I'm <span style="color:#FF69B4;">Sinem​🧚</span>
 </h1>
-
-<!-- Animasyonlu selam GIF'i -->
-<p align="center">
-  <img src="https://media.tenor.com/BQKbo_mXUx4AAAAi/hello-kitty-tea.gif" width="150"/>
-</p>
 
   
 <div align="center">
